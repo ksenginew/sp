@@ -1,0 +1,10 @@
+Benchmarking kv: items=200000, value_size=64 bytes
+------------------------------------------------------------------------------
+put (insert)                200000 ops |   0.1325 s |      1509896 ops/s |    662.3 ns/op
+put (overwrite)             200000 ops |   0.2667 s |       749944 ops/s |   1333.4 ns/op
+get (hit)                   200000 ops |   0.1918 s |      1042654 ops/s |    959.1 ns/op
+get (miss)                  200000 ops |   0.1683 s |      1188277 ops/s |    841.6 ns/op
+contains (hit)              200000 ops |   0.2334 s |       856990 ops/s |   1166.9 ns/op
+save (snapshot)             200000 ops |   0.0826 s |    206.56 MB/s
+load (snapshot)             200000 ops |   0.2402 s |     71.02 MB/s
+erase                       200000 ops |   0.3264 s |       612749 ops/s |   1632.0 ns/op
